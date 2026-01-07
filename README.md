@@ -27,7 +27,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution]([https://www.frontendmentor.io](https://www.frontendmentor.io/solutions/responsive-testimonials-grid-section-sZTpLYA1RQ))
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/responsive-testimonials-grid-section-sZTpLYA1RQ)
 - Live Site URL: [View Live Demo](https://izhal27.github.io/testimonials-grid-section/)
 
 ## My process
